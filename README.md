@@ -46,6 +46,6 @@ I'm a **seasoned software developer** with **7 years of experience**, specializi
 
 - **📸 Photography & Travel** – Capturing moments and exploring new places is something I truly enjoy.  
 
-  - **YouTube Channel:** [@imhumanpanda_](https://www.youtube.com/@imhumanpanda_)
+  - **YouTube Channel:** [@humanpandafilms](https://www.youtube.com/@humanpandafilms)
 
 
