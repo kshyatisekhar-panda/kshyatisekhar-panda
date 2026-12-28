@@ -1,51 +1,21 @@
-# Hi there! 👋 I'm Kshyatisekhar Panda
+# Hi, I'm Kshyatisekhar Panda
 
-## 🚀 About Me
+Software developer in Stockholm with 8 years of building web apps in TypeScript, React and Node.js. These days my main work is AI agents that help write and change web applications, with Claude Code, Codex and GitHub Copilot.
 
-I'm a **seasoned software developer** with **7 years of experience**, specializing in both **backend and frontend development**. I'm passionate about exploring new technologies, but the **sports domain** truly captures my heart. I love building applications that merge my **technical expertise** with my **passion for sports**, whether it's enhancing fan experiences or driving innovation in **sports analytics**.
+**Portfolio: [kshyatisekhar-panda.vercel.app](https://kshyatisekhar-panda.vercel.app/)**
 
-- 🔭 **Currently working on:** Dart Scoring Application and Sport Feed AI App 
-- 🌱 **Currently learning:** Next.js and Progressive Web Apps (PWAs), particularly with the Wakelock API. AI Tools, LLM Integration, Getting Better in Prompting...
-- 💬 **Ask me about:** JavaScript, TypeScript, and Full-Stack Development
-- 👨‍💻 **All of my projects are available on:** [GitHub](https://github.com/kshyatisekhar-panda)
+## A few things I've built
 
-## 💌 Connect with Me
+- **[Agent Rules Lint](https://github.com/kshyatisekhar-panda/agent-rules-lint):** checks the instruction files AI coding agents read for leaked secrets, dead paths and conflicting rules.
+- **[RAG from Scratch](https://github.com/kshyatisekhar-panda/rag-from-scratch):** retrieval augmented generation without frameworks, with hybrid search and a retrieval eval.
+- **[Fikarutten](https://fikarutten.se):** a bilingual guide to cafés and fika in Sweden.
 
-- **LinkedIn:** [Kshyatisekhar Panda](https://www.linkedin.com/in/kshyatisekhar-panda-589973145)
-- **Email:** [kshyatisekhar.dev@gmail.com](mailto:kshyatisekhar.dev@gmail.com)
+More on the [portfolio](https://kshyatisekhar-panda.vercel.app/).
 
----
+## Outside work
 
-## 🛠️ Tech Stack & Tools
+Club cricket as an all rounder in Sweden, and exploring the world whenever I can, seeing the different sides of life. I film the trips for [YouTube](https://youtube.com/@imhumanpanda_).
 
-### 🚀 Languages & Frameworks
-- **Frontend:** React.js, JavaScript (ES6+), TypeScript, SCSS, CSS, HTML, JSX
-- **Backend:** Node.js, Express.js, Core Java
-- **Databases:** MongoDB, PostgreSQL, OracleDB, SQL
-- **API & Tools:** REST API, GraphQL API, Webhook, Long Polling, Swagger UI, Postman, WebSocket, Socket.IO
+## Get in touch
 
-### ☁️ Cloud & DevOps
-- **Cloud Providers:** Google Cloud Platform, Amazon Web Services
-- **DevOps & Infrastructure:** Kubernetes, Docker, Jenkins, Grafana, Turbo Monorepo
-
----
-
-**🚀 Let's build something amazing together!** 💡
-
-## 🎯 Hobbies & Interests
-
-
-
-- **Sports Enthusiast** 🏏⚽ – I love all kinds of sports!  
-
-  - **Cricket Profile:** [CricClubs](https://cricclubs.com/cricketse/viewPlayer.do?playerId=3361996&clubId=8318) | [CricHeroes](https://cricheroes.com/player-profile/3079903/kshyatisekhar-panda/stats)  
-
-  - **Football** is another page of my life.  
-
-
-
-- **📸 Photography & Travel** – Capturing moments and exploring new places is something I truly enjoy.  
-
-  - **YouTube Channel:** [@humanpandafilms](https://www.youtube.com/@humanpandafilms)
-
-
+[LinkedIn](https://www.linkedin.com/in/kshyatisekhar-panda/) · [Email](mailto:kshyatisekhar.dev@gmail.com) · [Portfolio](https://kshyatisekhar-panda.vercel.app/)
