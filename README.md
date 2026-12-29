@@ -1,51 +1,53 @@
-# Hi there! 👋 I'm Kshyatisekhar Panda
+<img src="assets/banner.jpg" alt="Northern lights over Kiruna, photographed by me" width="100%">
 
-## 🚀 About Me
+<h1 align="center">Hi, I'm Kshyatisekhar Panda</h1>
 
-I'm a **seasoned software developer** with **7 years of experience**, specializing in both **backend and frontend development**. I'm passionate about exploring new technologies, but the **sports domain** truly captures my heart. I love building applications that merge my **technical expertise** with my **passion for sports**, whether it's enhancing fan experiences or driving innovation in **sports analytics**.
+<p align="center">
+  Software developer in Stockholm with 8 years of web apps in TypeScript, React and Node.js.<br>
+  These days I work with AI agents in everyday web development, and I'm keen on system design.
+</p>
 
-- 🔭 **Currently working on:** Dart Scoring Application and Sport Feed AI App 
-- 🌱 **Currently learning:** Next.js and Progressive Web Apps (PWAs), particularly with the Wakelock API. AI Tools, LLM Integration, Getting Better in Prompting...
-- 💬 **Ask me about:** JavaScript, TypeScript, and Full-Stack Development
-- 👨‍💻 **All of my projects are available on:** [GitHub](https://github.com/kshyatisekhar-panda)
+<p align="center">
+  <a href="https://kshyatisekhar-panda.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/portfolio-dark.svg"><img src="assets/buttons/portfolio-light.svg" alt="Portfolio" height="44"></picture></a>
+  <a href="https://www.linkedin.com/in/kshyatisekhar-panda/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/linkedin-dark.svg"><img src="assets/buttons/linkedin-light.svg" alt="LinkedIn" height="44"></picture></a>
+  <a href="mailto:kshyatisekhar.dev@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/email-dark.svg"><img src="assets/buttons/email-light.svg" alt="Email" height="44"></picture></a>
+  <a href="https://youtube.com/@imhumanpanda_"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/youtube-dark.svg"><img src="assets/buttons/youtube-light.svg" alt="YouTube" height="44"></picture></a>
+</p>
 
-## 💌 Connect with Me
+<br>
 
-- **LinkedIn:** [Kshyatisekhar Panda](https://www.linkedin.com/in/kshyatisekhar-panda-589973145)
-- **Email:** [kshyatisekhar.dev@gmail.com](mailto:kshyatisekhar.dev@gmail.com)
+## What I work on
 
----
+- **AI agents for web development:** agents that write and update real web applications, alongside the developers who own them.
+- **Teaching agents a project:** the instruction files and rules that tell an agent how a codebase works, and how to keep them from going stale.
+- **Running agents together:** a coordinator that hands work to specialist agents and keeps a person in charge of what ships.
+- **System design:** how the parts of a system fit together, from real time event platforms with live screens to workflows where several agents work together.
+- **The tools:** Claude Code, Codex and GitHub Copilot at work, and in my own time search systems and safety layers for AI requests.
 
-## 🛠️ Tech Stack & Tools
+## Projects
 
-### 🚀 Languages & Frameworks
-- **Frontend:** React.js, JavaScript (ES6+), TypeScript, SCSS, CSS, HTML, JSX
-- **Backend:** Node.js, Express.js, Core Java
-- **Databases:** MongoDB, PostgreSQL, OracleDB, SQL
-- **API & Tools:** REST API, GraphQL API, Webhook, Long Polling, Swagger UI, Postman, WebSocket, Socket.IO
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3><a href="https://github.com/kshyatisekhar-panda/agent-rules-lint">Agent Rules Lint</a></h3>
+      Checks the instruction files AI coding agents read for leaked secrets, dead paths and conflicting rules.
+      <br><br><sub>TypeScript · Node.js · GitHub Actions</sub>
+    </td>
+    <td width="33%" valign="top">
+      <h3><a href="https://github.com/kshyatisekhar-panda/rag-from-scratch">RAG from Scratch</a></h3>
+      Retrieval augmented generation without frameworks, with hybrid search and a retrieval eval.
+      <br><br><sub>Python · numpy · Claude</sub>
+    </td>
+    <td width="33%" valign="top">
+      <h3><a href="https://fikarutten.se">Fikarutten</a></h3>
+      A bilingual guide to cafés and fika in Stockholm, Gothenburg, Malmö and Uppsala.
+      <br><br><sub>Next.js · React · TypeScript</sub>
+    </td>
+  </tr>
+</table>
 
-### ☁️ Cloud & DevOps
-- **Cloud Providers:** Google Cloud Platform, Amazon Web Services
-- **DevOps & Infrastructure:** Kubernetes, Docker, Jenkins, Grafana, Turbo Monorepo
+More projects and case studies on my **[portfolio](https://kshyatisekhar-panda.vercel.app/)**.
 
----
+## Outside work
 
-**🚀 Let's build something amazing together!** 💡
-
-## 🎯 Hobbies & Interests
-
-
-
-- **Sports Enthusiast** 🏏⚽ – I love all kinds of sports!  
-
-  - **Cricket Profile:** [CricClubs](https://cricclubs.com/cricketse/viewPlayer.do?playerId=3361996&clubId=8318) | [CricHeroes](https://cricheroes.com/player-profile/3079903/kshyatisekhar-panda/stats)  
-
-  - **Football** is another page of my life.  
-
-
-
-- **📸 Photography & Travel** – Capturing moments and exploring new places is something I truly enjoy.  
-
-  - **YouTube Channel:** [@humanpandafilms](https://www.youtube.com/@humanpandafilms)
-
-
+Club cricket as an all rounder in Sweden, and exploring the world whenever I can, seeing the different sides of life. I film the trips for [YouTube](https://youtube.com/@imhumanpanda_).
