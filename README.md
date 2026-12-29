@@ -4,7 +4,7 @@
 
 <p align="center">
   Software developer in Stockholm with 8 years of web apps in TypeScript, React and Node.js.<br>
-  These days I work with AI agents in everyday web development, and I love a good system design problem.
+  These days I work with AI agents in everyday web development, and I'm keen on system design.
 </p>
 
 <p align="center">
