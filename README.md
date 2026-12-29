@@ -3,8 +3,8 @@
 <h1 align="center">Hi, I'm Kshyatisekhar Panda</h1>
 
 <p align="center">
-  Software developer in Stockholm. 8 years of web apps in TypeScript, React and Node.js.<br>
-  These days I build AI agents that help write and change web applications.
+  Software developer in Stockholm with 8 years of web apps in TypeScript, React and Node.js.<br>
+  These days I'm exploring how AI agents can take part in everyday web development.
 </p>
 
 <p align="center">
@@ -16,7 +16,14 @@
 
 <br>
 
-## Things I've built
+## What I'm exploring
+
+- **AI agents for web development:** agents that write and update real web applications, alongside the developers who own them.
+- **Teaching agents a project:** the instruction files and rules that tell an agent how a codebase works, and how to keep them from going stale.
+- **Running agents together:** a coordinator that hands work to specialist agents and keeps a person in charge of what ships.
+- **The tools:** Claude Code, Codex and GitHub Copilot at work, and in my own time search systems and safety layers for AI requests.
+
+## Projects
 
 <table>
   <tr>
