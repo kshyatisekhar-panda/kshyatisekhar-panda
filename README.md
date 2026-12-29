@@ -21,7 +21,7 @@
 - **AI agents for web development:** agents that write and update real web applications, alongside the developers who own them.
 - **Teaching agents a project:** the instruction files and rules that tell an agent how a codebase works, and how to keep them from going stale.
 - **Running agents together:** a coordinator that hands work to specialist agents and keeps a person in charge of what ships.
-- **System design:** how the parts of a system fit together, from real time event platforms with live screens to safety layers in front of AI models.
+- **System design:** how the parts of a system fit together, from real time event platforms with live screens to workflows where several agents work together.
 - **The tools:** Claude Code, Codex and GitHub Copilot at work, and in my own time search systems and safety layers for AI requests.
 
 ## Projects
