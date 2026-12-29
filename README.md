@@ -1,21 +1,45 @@
-# Hi, I'm Kshyatisekhar Panda
+<img src="assets/banner.jpg" alt="Northern lights over Kiruna, photographed by me" width="100%">
 
-Software developer in Stockholm with 8 years of building web apps in TypeScript, React and Node.js. These days my main work is AI agents that help write and change web applications, with Claude Code, Codex and GitHub Copilot.
+<h1 align="center">Hi, I'm Kshyatisekhar Panda</h1>
 
-**Portfolio: [kshyatisekhar-panda.vercel.app](https://kshyatisekhar-panda.vercel.app/)**
+<p align="center">
+  Software developer in Stockholm. 8 years of web apps in TypeScript, React and Node.js.<br>
+  These days I build AI agents that help write and change web applications.
+</p>
 
-## A few things I've built
+<p align="center">
+  <a href="https://kshyatisekhar-panda.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-5b52e0?style=for-the-badge" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/kshyatisekhar-panda/"><img src="https://img.shields.io/badge/LinkedIn-1a1a2e?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="mailto:kshyatisekhar.dev@gmail.com"><img src="https://img.shields.io/badge/Email-1a1a2e?style=for-the-badge" alt="Email"></a>
+  <a href="https://youtube.com/@imhumanpanda_"><img src="https://img.shields.io/badge/YouTube-1a1a2e?style=for-the-badge" alt="YouTube"></a>
+</p>
 
-- **[Agent Rules Lint](https://github.com/kshyatisekhar-panda/agent-rules-lint):** checks the instruction files AI coding agents read for leaked secrets, dead paths and conflicting rules.
-- **[RAG from Scratch](https://github.com/kshyatisekhar-panda/rag-from-scratch):** retrieval augmented generation without frameworks, with hybrid search and a retrieval eval.
-- **[Fikarutten](https://fikarutten.se):** a bilingual guide to cafés and fika in Sweden.
+<br>
 
-More on the [portfolio](https://kshyatisekhar-panda.vercel.app/).
+## Things I've built
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3><a href="https://github.com/kshyatisekhar-panda/agent-rules-lint">Agent Rules Lint</a></h3>
+      Checks the instruction files AI coding agents read for leaked secrets, dead paths and conflicting rules.
+      <br><br><sub>TypeScript · Node.js · GitHub Actions</sub>
+    </td>
+    <td width="33%" valign="top">
+      <h3><a href="https://github.com/kshyatisekhar-panda/rag-from-scratch">RAG from Scratch</a></h3>
+      Retrieval augmented generation without frameworks, with hybrid search and a retrieval eval.
+      <br><br><sub>Python · numpy · Claude</sub>
+    </td>
+    <td width="33%" valign="top">
+      <h3><a href="https://fikarutten.se">Fikarutten</a></h3>
+      A bilingual guide to cafés and fika in Stockholm, Gothenburg, Malmö and Uppsala.
+      <br><br><sub>Next.js · React · TypeScript</sub>
+    </td>
+  </tr>
+</table>
+
+More projects and case studies on my **[portfolio](https://kshyatisekhar-panda.vercel.app/)**.
 
 ## Outside work
 
 Club cricket as an all rounder in Sweden, and exploring the world whenever I can, seeing the different sides of life. I film the trips for [YouTube](https://youtube.com/@imhumanpanda_).
-
-## Get in touch
-
-[LinkedIn](https://www.linkedin.com/in/kshyatisekhar-panda/) · [Email](mailto:kshyatisekhar.dev@gmail.com) · [Portfolio](https://kshyatisekhar-panda.vercel.app/)
