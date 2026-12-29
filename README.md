@@ -8,10 +8,10 @@
 </p>
 
 <p align="center">
-  <a href="https://kshyatisekhar-panda.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-5b52e0?style=for-the-badge" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/kshyatisekhar-panda/"><img src="https://img.shields.io/badge/LinkedIn-1a1a2e?style=for-the-badge" alt="LinkedIn"></a>
-  <a href="mailto:kshyatisekhar.dev@gmail.com"><img src="https://img.shields.io/badge/Email-1a1a2e?style=for-the-badge" alt="Email"></a>
-  <a href="https://youtube.com/@imhumanpanda_"><img src="https://img.shields.io/badge/YouTube-1a1a2e?style=for-the-badge" alt="YouTube"></a>
+  <a href="https://kshyatisekhar-panda.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-5b52e0?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIiPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTIiIHI9IjEwIi8%2BPGVsbGlwc2UgY3g9IjEyIiBjeT0iMTIiIHJ4PSI0IiByeT0iMTAiLz48cGF0aCBkPSJNMiAxMmgyME00LjUgNi41aDE1TTQuNSAxNy41aDE1Ii8%2BPC9zdmc%2B" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/kshyatisekhar-panda/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYTIuMDYyIDIuMDYyIDAgMSAxIDAtNC4xMjUgMi4wNjIgMi4wNjIgMCAwIDEgMCA0LjEyNXpNNy4xMTkgMjAuNDUySDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2B" alt="LinkedIn"></a>
+  <a href="mailto:kshyatisekhar.dev@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email"></a>
+  <a href="https://youtube.com/@imhumanpanda_"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="YouTube"></a>
 </p>
 
 <br>
